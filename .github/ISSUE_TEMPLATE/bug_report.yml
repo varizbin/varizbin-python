@@ -1,0 +1,57 @@
+name: Bug Report
+description: Report a bug in Varizbin Python SDK
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue with **Varizbin Python SDK**!
+        **Never paste real API secrets (`sk_live_*`), bot tokens, or bank card numbers here.**
+  - type: input
+    id: runtime
+    attributes:
+      label: Python version
+      placeholder: "e.g. Python 3.12"
+    validations:
+      required: true
+  - type: input
+    id: sdk_version
+    attributes:
+      label: SDK version / commit
+      placeholder: "e.g. v1.0.0 or main commit hash"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Environment mode
+      options:
+        - test (pk_test_*)
+        - live (pk_live_*)
+        - webhook verification
+        - offline / unit test
+    validations:
+      required: true
+  - type: input
+    id: error_code
+    attributes:
+      label: HTTP status / API error code (if any)
+      placeholder: "e.g. 401 INVALID_SIGNATURE, 425 CLAIM_TOO_EARLY"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction steps / snippet
+      description: Remove all secrets before pasting.
+      render: text
+    validations:
+      required: true

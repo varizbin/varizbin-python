@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "varizbin-sdk"
+version = "1.0.0"
+description = "Official Python SDK for Varizbin — automated card-to-card payment verification for Telegram and Bale bots."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+keywords = ["varizbin", "telegram", "bale", "payment", "card-to-card", "iran", "sdk"]
+
+[project.urls]
+Homepage = "https://varizbin.ir"
+Documentation = "https://varizbin.ir/docs"
+Repository = "https://github.com/varizbin/varizbin-python"
+
+[tool.setuptools]
+py-modules = ["varizbin_sdk"]

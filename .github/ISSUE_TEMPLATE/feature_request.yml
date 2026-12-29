@@ -1,0 +1,26 @@
+name: Feature Request
+description: Suggest an improvement or feature for Varizbin Python SDK
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to build with Varizbin (Python)?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the API or helper you would like added.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links, Telegram/Bale bot library used, or examples.
+    validations:
+      required: false
